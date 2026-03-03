@@ -1,0 +1,18 @@
+[
+  {"id": "gatoArma", "nome": "Gato Arma", "descricao": "vai tomar peteco", "imagem": "/imagens/gatoArma.png", "inteligencia": 6, "caos": 8, "aura": 4, "poder": 9, "tamanho": 6},
+  {"id": "gatoBomb", "nome": "Gato Bomb", "descricao": "KABOOOMM", "imagem": "/imagens/gatoBomb.png", "inteligencia": 3, "caos": 10, "aura": 6, "poder": 9, "tamanho": 5},
+  {"id": "gatoBoxer", "nome": "Gato Boxer", "descricao": "Campeão dos ringues", "imagem": "/imagens/gatoBoxer.png", "inteligencia": 5, "caos": 7, "aura": 8, "poder": 9, "tamanho": 7},
+  {"id": "gatoCHad", "nome": "Gato Chad", "descricao": "Aura.", "imagem": "/imagens/gatoCHad.png", "inteligencia": 5, "caos": 4, "aura": 10, "poder": 8, "tamanho": 8},
+  {"id": "gatoFaca", "nome": "Gato Faca", "descricao": "pensa numa faca afiada", "imagem": "/imagens/gatoFaca.png", "inteligencia": 6, "caos": 7, "aura": 5, "poder": 8, "tamanho": 5},
+  {"id": "gatoGamer", "nome": "Gato Gamer", "descricao": "No x1 não peita", "imagem": "/imagens/gatoGamer.png", "inteligencia": 8, "caos": 6, "aura": 5, "poder": 4, "tamanho": 5},
+  {"id": "gatoGuitarra", "nome": "Gato Guitarra", "descricao": "não toca raul", "imagem": "/imagens/gatoGuitarra.png", "inteligencia": 6, "caos": 8, "aura": 9, "poder": 5, "tamanho": 6},
+  {"id": "gatoHaha", "nome": "Gato Haha", "descricao": "uai so serious", "imagem": "/imagens/gatoHaha.png", "inteligencia": 5, "caos": 7, "aura": 8, "poder": 3, "tamanho": 5},
+  {"id": "gatoNerd", "nome": "Gato Nerd", "descricao": "errrr, na verdade", "imagem": "/imagens/gatoNerd.png", "inteligencia": 10, "caos": 2, "aura": 4, "poder": 2, "tamanho": 4},
+  {"id": "gatoPastor", "nome": "Gato Pastor", "descricao": "EM NOME DO PAI", "imagem": "/imagens/gatoPastor.png", "inteligencia": 7, "caos": 3, "aura": 8, "poder": 5, "tamanho": 6},
+  {"id": "gatoPreso", "nome": "Gato Preso", "descricao": "o piorzin que ta tendo?", "imagem": "/imagens/gatoPreso.png", "inteligencia": 4, "caos": 4, "aura": 3, "poder": 4, "tamanho": 5},
+  {"id": "gatoPrincess", "nome": "Gato Princess", "descricao": "Realeza felina infernal", "imagem": "/imagens/gatoPrincess.png", "inteligencia": 6, "caos": 2, "aura": 9, "poder": 2, "tamanho": 4},
+  {"id": "gatoSoco", "nome": "Gato Soco", "descricao": "one punch cat ", "imagem": "/imagens/gatoSoco.png", "inteligencia": 4, "caos": 6, "aura": 6, "poder": 9, "tamanho": 6},
+  {"id": "gatoSurpreso", "nome": "Gato Surpreso", "descricao": "O que é isso?", "imagem": "/imagens/gatoSurpreso.png", "inteligencia": 3, "caos": 8, "aura": 5, "poder": 3, "tamanho": 5},
+  {"id": "gatoTank", "nome": "Gato Tank", "descricao": "Blindado e pesado", "imagem": "/imagens/gatoTank.png", "inteligencia": 4, "caos": 5, "aura": 5, "poder": 10, "tamanho": 9},
+  {"id": "gatoTijolo", "nome": "Gato Tijolo", "descricao": "Arremesso a distancia", "imagem": "/imagens/gatoTijolo.png", "inteligencia": 2, "caos": 4, "aura": 4, "poder": 8, "tamanho": 8}
+]
