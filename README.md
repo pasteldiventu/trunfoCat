@@ -63,4 +63,11 @@ O projeto tem duas partes: **frontend estático** (Vue) e **backend com WebSocke
 **Sugestão prática:**  
 - **Backend:** Render (plano free) ou Railway — sobe o `backend/` (raiz do repo = backend, ou configurar root e comando `node server.js`).  
 - **Frontend:** Vercel ou Netlify — conectar o repo, build em `frontend`, output `frontend/dist`.  
-- No frontend, configurar a URL do backend (ex.: `VITE_API_URL`) e no código usar essa URL para `fetch` e para o cliente Socket.io (no composable `useJogoOnline.js` já existe `import.meta.env.DEV ? 'http://localhost:3001' : window.location.origin` — em produção você pode usar `import.meta.env.VITE_API_URL || window.location.origin`).
+- No frontend, configurar a URL do backend (ex.: `VITE_API_URL`) e no código usar essa URL para `fetch` e para o cliente Socket.io.
+
+### Front acessar a API já deployada
+
+a API está em **https://trunfo-cat-q7y6.vercel.app**:
+
+1. **Build local:** no `frontend` já existe `.env.production` com `VITE_API_URL=https://trunfo-cat-q7y6.vercel.app`. Rode `npm run build` dentro de `frontend` e o build usará essa URL (chamadas à API e Socket.io).
+2. **Deploy do front na Vercel/Netlify:** no painel do projeto do frontend, crie a variável de ambiente **`VITE_API_URL`** = `https://trunfo-cat-q7y6.vercel.app` (sem barra no final). Faça um novo deploy para o build pegar a variável.
